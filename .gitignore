@@ -1,0 +1,57 @@
+# Backups and temp files
+*~
+*~[0-9]
+*.bak
+*.tmp
+*.swp
+*.log
+*.old
+*.new
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Common language patterns
+__pycache__/
+*.py[cod]
+*$py.class
+node_modules/
+dist/
+build/
+out/
+target/
+
+# Security & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pub
+*.cert
+*.crt
+*.pfx
+*.p12
+*.asc
+secret.txt
+credentials.json
+
+# Project specific
+github.url
+git.url*
+prompt.queue.txt*
